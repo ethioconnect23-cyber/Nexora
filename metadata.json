@@ -1,0 +1,6 @@
+{
+  "name": "Ethio Connect",
+  "description": "Ethiopia's B2B wholesale marketplace connecting retailers with verified suppliers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
